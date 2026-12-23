@@ -1,0 +1,28 @@
+{
+ "name": "Wissahickon trail history",
+ "short_name": "Wissahickon",
+ "description": "What happened near you in the Wissahickon Valley, and which way to look.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f1f4f0",
+ "theme_color": "#1d6a4c",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

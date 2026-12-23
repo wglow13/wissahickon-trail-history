@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wissahickon trail history</title>
+<meta name="description" content="A pocket history map for walking the Wissahickon Valley in Philadelphia. It shows what happened near you, which way to look and how sure the story is, and it works without a signal.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#1e2622" media="(prefers-color-scheme:dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Wissahickon">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <header id="head"><h1>Wissahickon trail history</h1><button id="off" type="button"><i></i><span>Getting ready…</span></button></header>
+  <div id="mapwrap">
+    <div id="map" role="region" aria-label="Map"><p class="wait">Loading the map…</p></div>
+    <div class="mapbtns"><button class="btn sq" id="laybtn" type="button" aria-label="Map layers" aria-controls="layers"></button><button class="btn sq" id="locbtn" type="button" aria-label="Show where I am"></button></div>
+    <button id="sizer" type="button">Bigger map</button>
+    <div id="notice" role="status" hidden></div>
+  </div>
+  <nav id="tabs" role="tablist" aria-label="Sections"></nav>
+  <main id="panel">
+    <section id="view" class="scroll" role="tabpanel" tabindex="-1"><p>Loading the stories…</p></section>
+    <section id="detail" class="scroll" aria-label="Story" hidden></section>
+  </main>
+  <div id="layers" role="dialog" aria-label="Map layers" hidden></div>
+</div>
+<noscript><p style="padding:1rem">This map needs JavaScript switched on.</p></noscript>
+<script src="lib/maplibre-gl.js"></script>
+<script src="core.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
